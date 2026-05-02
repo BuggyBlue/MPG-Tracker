@@ -1,0 +1,4 @@
+mpg_tracker.db
+__pycache__/
+*.pyc
+.venv/
